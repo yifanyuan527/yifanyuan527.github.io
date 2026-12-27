@@ -6,236 +6,266 @@
     <title>Yifan Yuan | CMU LTI</title>
     <meta
       name="description"
-      content="Academic homepage for Yifan Yuan, CMU M.S. student in Intelligent Information Systems interested in agentic RL, LLM agents, applied AI, and data-driven decision support."
+      content="Yifan Yuan is a master's student at Carnegie Mellon University's School of Computer Science, working on evaluation, context management and post-training for long-horizon LLM agents."
     />
-    <link rel="stylesheet" href="./styles.css?v=20260823-project-align-fixed" />
+    <link rel="stylesheet" href="./styles.css?v=20261227d" />
   </head>
   <body>
-    <main class="page-shell">
+    <div class="page">
       <header class="site-header">
         <a class="brand" href="#top">Yifan Yuan</a>
         <nav aria-label="Primary navigation">
           <a href="#education">Education</a>
+          <a href="#research">Research</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
 
-      <section id="top" class="intro">
-        <div class="intro-main">
-          <h1>Yifan Yuan</h1>
-          <p class="subtitle">
-            MIIS Student at CMU LTI
-          </p>
-          <div class="bio">
-            <p>
-              Hi, I am Yifan Yuan, a master's student in Intelligent Information
-              Systems at Carnegie Mellon University's School of Computer
-              Science. I previously worked as a Machine Learning Intern at
-              Schneider Electric and have experience across applied AI and
-              machine learning research, ranging from model fine-tuning with
-              LoRA to building multi-agent workflows, anomaly detection systems
-              and data-supported decision-making.
+      <main>
+        <section id="top" class="intro">
+          <div class="intro-text">
+            <p class="eyebrow">Carnegie Mellon University · Language Technologies Institute</p>
+            <h1>Yifan Yuan</h1>
+            <p class="lede">
+              I am a master's student at Carnegie Mellon University's School of
+              Computer Science, focusing on machine learning and natural
+              language processing. I work on evaluating and training LLM
+              agents for long, multi-step tasks.
             </p>
             <p>
-              I am currently interested in how LLM-based agents can learn to act
-              more adaptively and reliably over long-horizon tasks, with
-              particular interests in post-training and reinforcement learning,
-              as well as retrieval, memory and communication mechanism.
+              At CMU's Language Technologies Institute, I build evaluation
+              infrastructure for context management in long-horizon agents,
+              with an interface layer that adapts it to RL training. Before CMU, I built
+              LangGraph multi-agent and anomaly detection systems at Schneider Electric
+              and worked on large-scale manufacturing data at Aptiv.
             </p>
           </div>
-        </div>
-
-        <aside class="profile-card" aria-label="Profile">
-          <div class="profile-photo">
-            <img src="./assets/yifan-yuan-headshot.png" alt="Yifan Yuan headshot" />
+          <div class="profile">
+            <div class="portrait">
+              <img src="./assets/headshot.jpg?v=3" alt="Portrait of Yifan Yuan" width="720" height="833" />
+            </div>
+            <p class="links">
+              <a href="mailto:yifanyu2@andrew.cmu.edu">Email</a>
+              <a href="https://www.linkedin.com/in/yifan527/">LinkedIn</a>
+              <a href="https://github.com/yifanyuan527">GitHub</a>
+            </p>
           </div>
-          <div class="contact-stack">
-            <a href="mailto:yifanyu2@andrew.cmu.edu">yifanyu2@andrew.cmu.edu</a>
-            <a href="https://www.linkedin.com/in/yifan527/">LinkedIn</a>
-            <a href="./assets/Yifan-Yuan-Resume.pdf">Resume PDF</a>
-          </div>
-        </aside>
-      </section>
+        </section>
 
-      <section class="section interests">
-        <h2>Research Interests</h2>
-        <ul class="interest-list">
-          <li>
-            LLM post-training and agentic reinforcement learning for adaptive
-            decision-making: when to plan, call tools, explore alternatives, or
-            stop and hand decisions back to humans.
-          </li>
-          <li>
-            Memory and communication in long-context and multi-agent systems,
-            especially how agents coordinate over time while keeping useful
-            state and avoiding unreliable context.
-          </li>
-          <li>
-            Information retrieval for agentic workflows, including RAG, vector
-            search, and retrieval policies that remain accurate, efficient, and
-            robust in production.
-          </li>
-        </ul>
-      </section>
+        <section class="section">
+          <h2>Interests</h2>
+          <ul class="interests">
+            <li>
+              <strong>Evaluation of long-horizon agents.</strong>
+              Comparing methods fairly when every agent harness mixes its own
+              prompts, tools and context handling.
+            </li>
+            <li>
+              <strong>Context management and memory.</strong>
+              What an agent should keep, compress or drop as a task grows past
+              its context window.
+            </li>
+            <li>
+              <strong>LLM post-training and reinforcement learning.</strong>
+              Training agents to learn from experience and to generalize to
+              unfamiliar tasks and harnesses.
+            </li>
+          </ul>
+        </section>
 
-      <section id="education" class="section">
-        <h2>Education</h2>
-        <div class="entry-list">
+        <section id="education" class="section">
+          <h2>Education</h2>
+
           <article class="entry">
-            <div>
+            <div class="entry-head">
               <h3>Carnegie Mellon University</h3>
-              <p>M.S. in Intelligent Information Systems, School of Computer Science</p>
+              <span class="when">Expected Dec. 2027 · Pittsburgh, PA</span>
             </div>
-            <span>Dec. 2027<br />Pittsburgh, PA</span>
+            <p>M.S. in Intelligent Information Systems, School of Computer Science</p>
+            <p class="muted">Coursework: Natural Language Processing, Deep Learning Systems, ML in Production</p>
           </article>
+
           <article class="entry">
-            <div>
-              <h3>University of Michigan, Ann Arbor</h3>
-              <p>
-                <span class="program-line">College of Engineering exchange program. GPA: 3.97/4.0.</span>
-                <span class="program-line">Coursework: machine learning, statistics, stochastic processes, optimization.</span>
-              </p>
-            </div>
-            <span>Aug. 2024 - May 2025<br />Ann Arbor, MI</span>
-          </article>
-          <article class="entry">
-            <div>
+            <div class="entry-head">
               <h3>The University of Melbourne</h3>
-              <p>
-                B.S. in Data Science. WAM: 87/100, H1, GPA: 3.917/4.0.
-              </p>
+              <span class="when">Dec. 2025 · Melbourne, Australia</span>
             </div>
-            <span>Dec. 2025<br />Melbourne, Australia</span>
+            <p>B.S. in Data Science. GPA 3.917/4.0</p>
           </article>
-        </div>
-      </section>
 
-      <section id="experience" class="section">
-        <h2>Experiences</h2>
-        <div class="entry-list">
-          <article class="entry experience-entry">
-            <div>
-              <h3>Shanghai Electric</h3>
-              <p class="role">AI Product Development Intern</p>
-              <p>Worked on HR recruitment agents and a talent intelligence network for enterprise workforce planning.</p>
-              <div class="module-list">
-                <span>Human-in-the-loop</span>
-                <span>Talent intelligence network</span>
-                <span>Traceable decision support</span>
-              </div>
+          <article class="entry">
+            <div class="entry-head">
+              <h3>University of Michigan, Ann Arbor</h3>
+              <span class="when">Aug. 2024 – May 2025 · Ann Arbor, MI</span>
             </div>
-            <span>Feb. 2026 - Jul. 2026</span>
+            <p>Exchange program at the College of Engineering. GPA 3.97/4.0</p>
+            <p class="muted">Coursework: Machine Learning, Statistics, Stochastic Processes, Nonlinear Optimization</p>
           </article>
-          <article class="entry experience-entry">
-            <div>
+        </section>
+
+        <section id="research" class="section">
+          <h2>Research</h2>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Context Management for Long-Horizon Agents</h3>
+              <span class="when">Ongoing</span>
+            </div>
+            <p class="role">Graduate Student Researcher, CMU Language Technologies Institute</p>
+            <p>
+              Each agent harness builds in its own context handling, so results
+              are hard to compare and a strategy is tied to the harness it was
+              written for. I built an evaluation framework with a
+              harness-agnostic layer that replaces the built-in context
+              handling, so the same strategies can be benchmarked head-to-head.
+            </p>
+            <ul class="facts">
+              <li><b>16</b> agent harnesses supported</li>
+              <li><b>10</b> context-management strategies compared</li>
+              <li>End-to-end Docker tests for config-restore, cache-collision and post-compaction state failures</li>
+              <li>Interface layer to MILES and SGLang for GRPO training, with no changes to either codebase</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="experience" class="section">
+          <h2>Experience</h2>
+
+          <article class="entry">
+            <div class="entry-head">
               <h3>Schneider Electric</h3>
-              <p class="role">Machine Learning Intern</p>
-              <p>Worked on multi-agent virtual factory operations and a monitoring system for production anomaly detection.</p>
-              <div class="module-list">
-                <span>Multi-agent systems</span>
-                <span>Monitoring system</span>
-                <span>Python/SQL modeling</span>
-              </div>
+              <span class="when">May 2025 – Jul. 2025 · Shanghai</span>
             </div>
-            <span>May 2025 - Jul. 2025</span>
+            <p class="role">Machine Learning Intern</p>
+            <p>Worked on a LangGraph multi-agent virtual factory and a real-time monitoring system for production anomaly detection.</p>
+            <div class="tags"><span>Multi-agent systems</span><span>Anomaly detection</span><span>Python/SQL modeling</span></div>
           </article>
-          <article class="entry experience-entry">
-            <div>
+
+          <article class="entry">
+            <div class="entry-head">
               <h3>Center for Healthcare Engineering &amp; Patient Safety, University of Michigan</h3>
-              <p class="role">Research Assistant</p>
-              <p>Supported healthcare operations research on antenatal care delivery.</p>
-              <div class="module-list">
-                <span>Healthcare data validation</span>
-                <span>Clinical workflow mapping</span>
-                <span>Policy impact analysis</span>
-              </div>
+              <span class="when">Jan. 2025 – May 2025 · Ann Arbor</span>
             </div>
-            <span>Jan. 2025 - May 2025</span>
+            <p class="role">Research Assistant</p>
+            <p>Supported healthcare operations research on antenatal care delivery.</p>
+            <div class="tags"><span>Healthcare data validation</span><span>Clinical workflow mapping</span><span>Policy impact analysis</span></div>
           </article>
-          <article class="entry experience-entry">
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Aptiv</h3>
+              <span class="when">Nov. 2023 – Feb. 2024 · Shanghai</span>
+            </div>
+            <p class="role">Data Analysis Intern</p>
+            <p>Worked on large-scale data processing and real-time dashboards for operational analytics.</p>
+            <div class="tags"><span>Large-scale data processing</span><span>SQL</span><span>Tableau</span></div>
+          </article>
+        </section>
+
+        <section id="projects" class="section">
+          <h2>Projects</h2>
+
+          <article class="project full-figure">
+            <a class="figure" href="./assets/recsys-architecture.png">
+              <img src="./assets/recsys-architecture.png" alt="System architecture: Kafka ingestion, blue/green serving behind a router, retraining with a model registry, and monitoring" width="2400" height="1390" />
+            </a>
             <div>
-              <h3>Aptiv (Delphi)</h3>
-              <p class="role">Data Analysis Intern</p>
-              <p>Worked on large-scale data processing and real-time interactive dashboards for operational analytics.</p>
-              <div class="module-list">
-                <span>Large-scale data processing</span>
-                <span>SQL</span>
-                <span>Real-time dashboards</span>
-              </div>
-            </div>
-            <span>Nov. 2023 - Feb. 2024</span>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" class="section">
-        <h2>Selected Projects</h2>
-        <p class="section-intro">
-          Representative applied AI and research projects are highlighted.
-        </p>
-        <div class="project-list">
-          <article class="project bnpl-project">
-            <div class="project-thumb">
-              <img src="./assets/bnpl-platform.png" alt="BNPL merchant risk platform screenshot" />
-            </div>
-            <div class="project-copy">
-              <h3>Buy-Now-Pay-Later Merchant Risk Modeling and Ranking System</h3>
-              <p class="project-meta">Applied Machine Learning Project, 2025; supervised by Prof. Mingming Gong</p>
+              <h3>Production Movie Recommendation System</h3>
+              <p class="meta">CMU, 2026 · Docker, Kafka, Prometheus, Grafana, Flask</p>
               <p>
-                An end-to-end applied ML system for merchant fraud risk and
-                portfolio ranking under extreme label sparsity, with a
-                prototyped interactive platform for configurable ranking and
-                portfolio review.
+                Built and operated a recommender over 1.1B streamed watch events, serving about 750K requests per day at 99.97% availability. Includes versioned retraining, blue/green model switches with rollback, live monitoring, and A/B tests with bootstrap confidence intervals.
               </p>
-              <div class="tags"><span>Python</span><span>KNN</span><span>Fraud modeling</span><span>ETL</span></div>
             </div>
           </article>
-          <article class="project">
-            <div class="project-thumb">
-              <img src="./assets/lora-report-preview.png" alt="LoRA validation accuracy and training time graph" />
-            </div>
-            <div class="project-copy">
-              <h3>Optimizing Image Classification with Layer Freezing and LoRA</h3>
-              <p class="project-meta">Individual Deep Learning Project, 2024</p>
-              <p>A study of parameter-efficient transfer learning across CNN and Transformer architectures.</p>
-              <div class="tags"><span>PyTorch</span><span>ResNet</span><span>VGG</span><span>ViT</span><span>LoRA</span></div>
-            </div>
-          </article>
-          <article class="project portrait-project">
-            <div class="project-thumb">
-              <img src="./assets/sde-poster.png" alt="Stochastic differential equations poster" />
-            </div>
-            <div class="project-copy">
-              <h3>The Role of Multiplicative Noise in Cellular Decision-Making: Insights from Stochastic Differential Equations</h3>
-              <p class="project-meta">Mathematics and Statistics Vacation Research Scholarship, 2025; supervised by Prof. Michael Stumpf</p>
-              <p>
-                A computational study of how state-dependent noise reshapes
-                probabilistic landscapes in biological systems.
-              </p>
-              <div class="tags"><span>Julia</span><span>SDE</span><span>Scientific computing</span></div>
-            </div>
-          </article>
-        </div>
-      </section>
 
-      <section class="section">
-        <h2>Skills</h2>
-        <div class="skill-list">
-          <span>Python</span><span>R</span><span>C</span><span>Julia</span>
-          <span>SQL</span><span>PyTorch</span><span>PySpark</span>
-          <span>Tableau</span><span>Excel</span><span>VBA</span><span>ProModel</span>
-        </div>
-      </section>
+          <article class="project with-figure wide-figure">
+            <a class="figure" href="./assets/needle-architecture.png">
+              <img src="./assets/needle-architecture.png" alt="Architecture of the Needle library, from models down to C++ and CUDA kernels" width="1800" height="1200" />
+            </a>
+            <div>
+              <h3>Needle: Deep Learning Framework from Scratch</h3>
+              <p class="meta">CMU, 2026 · Python, C++, CUDA</p>
+              <p>
+                A PyTorch-style deep learning library with automatic differentiation, neural network modules, and a strided NDArray backend with CPU and GPU kernels. Extended with the Lion, Adafactor and Muon optimizers, compared with SGD, Adam and AdamW on ResNet and LSTM models.
+              </p>
+            </div>
+          </article>
+
+          <article class="project with-figure">
+            <a class="figure" href="./assets/bnpl-platform.png">
+              <img src="./assets/bnpl-platform-thumb.jpg" alt="Screenshot of the BNPL merchant risk platform" width="900" height="1137" />
+            </a>
+            <div>
+              <h3>BNPL Merchant Risk Modeling and Ranking</h3>
+              <p class="meta">University of Melbourne, 2025 · supervised by Prof. Mingming Gong · PySpark, JavaScript</p>
+              <p>
+                An end-to-end system for merchant fraud risk and portfolio
+                ranking under extreme label sparsity. I designed a KNN
+                look-alike fraud model with only 114 labeled merchants across
+                about 13M transactions, tuned it with ablation tests and
+                validated it on held-out fraud cases. The project includes an
+                ETL pipeline and an interactive ranking platform.
+              </p>
+            </div>
+          </article>
+
+          <article class="project with-figure wide-figure">
+            <a class="figure" href="./assets/lora-report-preview.png">
+              <img src="./assets/lora-report-preview-thumb.jpg" alt="Validation accuracy and training time with and without LoRA" width="1100" height="471" />
+            </a>
+            <div>
+              <h3>Image Classification with Layer Freezing and LoRA</h3>
+              <p class="meta">2024 · PyTorch, ResNet, VGG, ViT</p>
+              <p>
+                A study of parameter-efficient transfer learning across CNN and
+                Transformer architectures. Selectively fine-tuning ResNet-34
+                lifted accuracy from 75.9% (FC-only) to 90.6% with 38% fewer
+                trainable parameters than full training.
+              </p>
+            </div>
+          </article>
+
+          <article class="project with-figure">
+            <a class="figure" href="./assets/sde-poster.png">
+              <img src="./assets/sde-poster-thumb.jpg" alt="Research poster on multiplicative noise in cellular decision-making" width="900" height="1273" />
+            </a>
+            <div>
+              <h3>Multiplicative Noise in Cellular Decision-Making</h3>
+              <p class="meta">Vacation Research Scholarship, University of Melbourne, 2025 · supervised by Prof. Michael Stumpf · Julia</p>
+              <p>
+                Simulated cell-fate stochastic differential equations under
+                multiplicative noise, validated steady-state distributions
+                against the analytical solution with kernel density estimation,
+                and identified the critical noise intensity where a monostable
+                system becomes bistable.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <dl class="skills">
+            <dt>ML &amp; LLM</dt>
+            <dd>PyTorch, Hugging Face, scikit-learn, LangGraph, LangChain, RAG, multi-agent orchestration, RL (GRPO)</dd>
+            <dt>Data &amp; MLOps</dt>
+            <dd>PySpark, pandas, NumPy, Docker, CI/CD, Prometheus, A/B testing</dd>
+            <dt>Programming</dt>
+            <dd>Python, SQL, C++, CUDA, Julia, JavaScript, R, Bash, Git</dd>
+          </dl>
+        </section>
+      </main>
 
       <footer id="contact" class="footer">
         <p>
-          Yifan Yuan | Carnegie Mellon University |
           <a href="mailto:yifanyu2@andrew.cmu.edu">yifanyu2@andrew.cmu.edu</a>
+          <a href="https://www.linkedin.com/in/yifan527/">LinkedIn</a>
+          <a href="https://github.com/yifanyuan527">GitHub</a>
         </p>
-        <p class="updated">Last updated: Aug. 2026</p>
+        <p class="muted">Last updated: Dec. 2026</p>
       </footer>
-    </main>
+    </div>
   </body>
 </html>
